@@ -41,7 +41,7 @@ vetis = { version = "0.1.7-beta.5" }
 [dev-dependencies]
 caramelo = "0.1.5"
 deboa = { version = "0.1.5-beta.3" }
-deboa-tokio = { version = "0.1.4-beta.3", default-features = false, features = [
+deboa-tokio = { version = "0.2.0", default-features = false, features = [
     "http3",
     "rust-tls",
     "default-rustls-provider",
